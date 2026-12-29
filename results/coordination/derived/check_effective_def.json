@@ -1,0 +1,18 @@
+{
+ "counter|held0|tile0|deliv0|shared0": 14882,
+ "counter|held0|tile0|deliv0|shared1": 4,
+ "counter|held0|tile1|deliv0|shared1": 3,
+ "counter|held1|tile0|deliv0|shared1": 1,
+ "counter|held1|tile1|deliv0|shared0": 8648,
+ "counter|held1|tile1|deliv0|shared1": 2,
+ "dish_disp|held0|tile0|deliv0|shared0": 3629,
+ "dish_disp|held1|tile0|deliv0|shared0": 9699,
+ "floor|held0|tile0|deliv0|shared0": 19084,
+ "floor|held0|tile0|deliv0|shared1": 20,
+ "onion_disp|held0|tile0|deliv0|shared0": 19967,
+ "onion_disp|held1|tile0|deliv0|shared0": 36394,
+ "pot|held0|tile0|deliv0|shared0": 21825,
+ "pot|held1|tile1|deliv0|shared0": 43304,
+ "serve|held0|tile0|deliv0|shared0": 3195,
+ "serve|held1|tile0|deliv1|shared0": 8695
+}

@@ -1,0 +1,287 @@
+{
+ "rule": "closest_stronger_pair_v1",
+ "rule_registered": "2026-10-20 (decision 4), before any Carroll-recipe model was trained or evaluated",
+ "rule_text": "Inputs: for each of the 5 BC_train and 5 H_proxy candidates of the layout (seeds 5415, 2652, 6440, 1965, 6647; recipe carroll_release_v1), its self-play evaluation: 100 games x 400 steps, the model paired with itself (one independent agent per seat), eval seed 64. A candidate's score S is its mean sparse team return over the 100 games. 1. Eligible <=> S >= 20. 2. Qualifying pairs: every (BC_train b, H_proxy h), both eligible, with S_h > S_b (strictly stronger). 3. Selected: the qualifying pair with the smallest gap S_h - S_b. Ties, in order: (i) the BC_train whose S is closest to the median S of the eligible BC_train candidates (mean of the two middle values if their number is even); (ii) BC_train seed order 5415, 2652, 6440, 1965, 6647; (iii) H_proxy seed order. Comparisons are exact (totals of returns that are multiples of 20). 4. If no BC_train or no H_proxy is eligible, or no qualifying pair exists, nothing is selected: the result is flagged and the decision is the user's. A weaker H_proxy is never chosen automatically. 5. The result is a proposal; the pair is used only after the user approves it and it is pinned.",
+ "layout": "cramped_room",
+ "status": "selected",
+ "decision_required": false,
+ "bc_train": {
+  "dataset": "bc_train",
+  "seed": 1965,
+  "seed_order": 3,
+  "path": "bc_train_seed1965.npz",
+  "sha256": "5d3604873551b55f8d22465284ebb533b169194676049fae2b49901f5bebd646",
+  "n_games": 100,
+  "sparse_total": 11080.0,
+  "selfplay_mean": 110.8,
+  "selfplay_se": 2.209620836800794,
+  "eligible": true
+ },
+ "h_proxy": {
+  "dataset": "h_proxy",
+  "seed": 5415,
+  "seed_order": 0,
+  "path": "h_proxy_seed5415.npz",
+  "sha256": "3b68f2f361d56bd85d480f036a01a9059309b08ae989b4cf362506cbee84e3b0",
+  "n_games": 100,
+  "sparse_total": 11140.0,
+  "selfplay_mean": 111.4,
+  "selfplay_se": 2.7598126125818143,
+  "eligible": true
+ },
+ "adopted": false,
+ "note": "Proposal only. Used by the experiment only after manual selection and pinning in rssm/partners.py and rssm/final_eval.py.",
+ "candidates": {
+  "bc_train": [
+   {
+    "dataset": "bc_train",
+    "seed": 5415,
+    "seed_order": 0,
+    "path": "bc_train_seed5415.npz",
+    "sha256": "38187a92cab8373a9c7c219597b6aa3b2008c5406659a00e6c5746d48a7c2cc6",
+    "n_games": 100,
+    "sparse_total": 11160.0,
+    "selfplay_mean": 111.6,
+    "selfplay_se": 1.9731531449264985,
+    "eligible": true
+   },
+   {
+    "dataset": "bc_train",
+    "seed": 2652,
+    "seed_order": 1,
+    "path": "bc_train_seed2652.npz",
+    "sha256": "4aa1e3f122f87f3a910a54bfbb9c1f955071ae80c4e71d943f67850faf5e0dc4",
+    "n_games": 100,
+    "sparse_total": 9820.0,
+    "selfplay_mean": 98.2,
+    "selfplay_se": 2.757469195410234,
+    "eligible": true
+   },
+   {
+    "dataset": "bc_train",
+    "seed": 6440,
+    "seed_order": 2,
+    "path": "bc_train_seed6440.npz",
+    "sha256": "6bd5dc45e2139d85b1f3c157eec5fbf24b3a9cd00f4e6b718766d4160f98bad7",
+    "n_games": 100,
+    "sparse_total": 9860.0,
+    "selfplay_mean": 98.6,
+    "selfplay_se": 3.2318490813849103,
+    "eligible": true
+   },
+   {
+    "dataset": "bc_train",
+    "seed": 1965,
+    "seed_order": 3,
+    "path": "bc_train_seed1965.npz",
+    "sha256": "5d3604873551b55f8d22465284ebb533b169194676049fae2b49901f5bebd646",
+    "n_games": 100,
+    "sparse_total": 11080.0,
+    "selfplay_mean": 110.8,
+    "selfplay_se": 2.209620836800794,
+    "eligible": true
+   },
+   {
+    "dataset": "bc_train",
+    "seed": 6647,
+    "seed_order": 4,
+    "path": "bc_train_seed6647.npz",
+    "sha256": "593018622967a5ef88d212700d3e389aa6f2a238de37ef85402a8fccb4f5eccb",
+    "n_games": 100,
+    "sparse_total": 10300.0,
+    "selfplay_mean": 103.0,
+    "selfplay_se": 1.9771421064483223,
+    "eligible": true
+   }
+  ],
+  "h_proxy": [
+   {
+    "dataset": "h_proxy",
+    "seed": 5415,
+    "seed_order": 0,
+    "path": "h_proxy_seed5415.npz",
+    "sha256": "3b68f2f361d56bd85d480f036a01a9059309b08ae989b4cf362506cbee84e3b0",
+    "n_games": 100,
+    "sparse_total": 11140.0,
+    "selfplay_mean": 111.4,
+    "selfplay_se": 2.7598126125818143,
+    "eligible": true
+   },
+   {
+    "dataset": "h_proxy",
+    "seed": 2652,
+    "seed_order": 1,
+    "path": "h_proxy_seed2652.npz",
+    "sha256": "4518cc947e38eaf86a3419325c19a8f231422e2ce3245e3f1276305508ff0097",
+    "n_games": 100,
+    "sparse_total": 11460.0,
+    "selfplay_mean": 114.6,
+    "selfplay_se": 1.9664868947111518,
+    "eligible": true
+   },
+   {
+    "dataset": "h_proxy",
+    "seed": 6440,
+    "seed_order": 2,
+    "path": "h_proxy_seed6440.npz",
+    "sha256": "79266b880973f78e0f8bfeadc2ba5456b4bc18ce5c7846dcf54aed0d7bb4e698",
+    "n_games": 100,
+    "sparse_total": 9240.0,
+    "selfplay_mean": 92.4,
+    "selfplay_se": 3.2756216157695883,
+    "eligible": true
+   },
+   {
+    "dataset": "h_proxy",
+    "seed": 1965,
+    "seed_order": 3,
+    "path": "h_proxy_seed1965.npz",
+    "sha256": "6a19a7d8d76252a7eafbe0cc549f0167acab96c763d10279af20aee4edbb13a0",
+    "n_games": 100,
+    "sparse_total": 11560.0,
+    "selfplay_mean": 115.6,
+    "selfplay_se": 1.960828520000789,
+    "eligible": true
+   },
+   {
+    "dataset": "h_proxy",
+    "seed": 6647,
+    "seed_order": 4,
+    "path": "h_proxy_seed6647.npz",
+    "sha256": "d49679e72162d2539eafdcb8e0031a59d82e69a5eced2b4ef9b62b5729de2782",
+    "n_games": 100,
+    "sparse_total": 10640.0,
+    "selfplay_mean": 106.4,
+    "selfplay_se": 3.4334068835899467,
+    "eligible": true
+   }
+  ]
+ },
+ "qualifying_pairs": [
+  {
+   "bc_train_seed": 1965,
+   "h_proxy_seed": 5415,
+   "gap": 0.6,
+   "bc_train_mean": 110.8,
+   "h_proxy_mean": 111.4
+  },
+  {
+   "bc_train_seed": 5415,
+   "h_proxy_seed": 2652,
+   "gap": 3.0,
+   "bc_train_mean": 111.6,
+   "h_proxy_mean": 114.6
+  },
+  {
+   "bc_train_seed": 6647,
+   "h_proxy_seed": 6647,
+   "gap": 3.4,
+   "bc_train_mean": 103.0,
+   "h_proxy_mean": 106.4
+  },
+  {
+   "bc_train_seed": 1965,
+   "h_proxy_seed": 2652,
+   "gap": 3.8,
+   "bc_train_mean": 110.8,
+   "h_proxy_mean": 114.6
+  },
+  {
+   "bc_train_seed": 5415,
+   "h_proxy_seed": 1965,
+   "gap": 4.0,
+   "bc_train_mean": 111.6,
+   "h_proxy_mean": 115.6
+  },
+  {
+   "bc_train_seed": 1965,
+   "h_proxy_seed": 1965,
+   "gap": 4.8,
+   "bc_train_mean": 110.8,
+   "h_proxy_mean": 115.6
+  },
+  {
+   "bc_train_seed": 6440,
+   "h_proxy_seed": 6647,
+   "gap": 7.8,
+   "bc_train_mean": 98.6,
+   "h_proxy_mean": 106.4
+  },
+  {
+   "bc_train_seed": 2652,
+   "h_proxy_seed": 6647,
+   "gap": 8.2,
+   "bc_train_mean": 98.2,
+   "h_proxy_mean": 106.4
+  },
+  {
+   "bc_train_seed": 6647,
+   "h_proxy_seed": 5415,
+   "gap": 8.4,
+   "bc_train_mean": 103.0,
+   "h_proxy_mean": 111.4
+  },
+  {
+   "bc_train_seed": 6647,
+   "h_proxy_seed": 2652,
+   "gap": 11.6,
+   "bc_train_mean": 103.0,
+   "h_proxy_mean": 114.6
+  },
+  {
+   "bc_train_seed": 6647,
+   "h_proxy_seed": 1965,
+   "gap": 12.6,
+   "bc_train_mean": 103.0,
+   "h_proxy_mean": 115.6
+  },
+  {
+   "bc_train_seed": 6440,
+   "h_proxy_seed": 5415,
+   "gap": 12.8,
+   "bc_train_mean": 98.6,
+   "h_proxy_mean": 111.4
+  },
+  {
+   "bc_train_seed": 2652,
+   "h_proxy_seed": 5415,
+   "gap": 13.2,
+   "bc_train_mean": 98.2,
+   "h_proxy_mean": 111.4
+  },
+  {
+   "bc_train_seed": 6440,
+   "h_proxy_seed": 2652,
+   "gap": 16.0,
+   "bc_train_mean": 98.6,
+   "h_proxy_mean": 114.6
+  },
+  {
+   "bc_train_seed": 2652,
+   "h_proxy_seed": 2652,
+   "gap": 16.4,
+   "bc_train_mean": 98.2,
+   "h_proxy_mean": 114.6
+  },
+  {
+   "bc_train_seed": 6440,
+   "h_proxy_seed": 1965,
+   "gap": 17.0,
+   "bc_train_mean": 98.6,
+   "h_proxy_mean": 115.6
+  },
+  {
+   "bc_train_seed": 2652,
+   "h_proxy_seed": 1965,
+   "gap": 17.4,
+   "bc_train_mean": 98.2,
+   "h_proxy_mean": 115.6
+  }
+ ],
+ "trace": [
+  "eligible BC_train seeds (S >= 20): [5415, 2652, 6440, 1965, 6647] of 5",
+  "eligible H_proxy seeds (S >= 20): [5415, 2652, 6440, 1965, 6647] of 5",
+  "median eligible BC_train S = 103.00; 17 qualifying pairs (S_h > S_b)",
+  "closest pair: BC_train 1965 (110.8) / H_proxy 5415 (111.4), gap +0.6"
+ ]
+}

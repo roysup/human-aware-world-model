@@ -1,0 +1,56 @@
+{
+ "model": "PPO-BC",
+ "layout": "cramped_room",
+ "seeds": [
+  9456,
+  1887,
+  5578,
+  5987,
+  516
+ ],
+ "trainer": "python -m ppo_bc.train",
+ "trainer_flags": [
+  "--layout",
+  "cramped_room",
+  "--obs-encoding",
+  "modern26",
+  "--coef-source",
+  "as_run"
+ ],
+ "smoke_flags": [
+  "--num-envs",
+  "2",
+  "--total-env-steps",
+  "2400",
+  "--minibatches",
+  "2",
+  "--shaping-horizon",
+  "1600",
+  "--sp-horizon",
+  "800",
+  "1600",
+  "--eval-every",
+  "2",
+  "--eval-episodes",
+  "2",
+  "--eval-envs",
+  "2",
+  "--save-every",
+  "2",
+  "--device",
+  "cpu"
+ ],
+ "protocol": "Carroll et al. (2019) PPO-BC: self-play annealed to BC_train; schedule and hyperparameters in carroll/layouts.py and carroll/schedules.py; loss coefficients as executed by the original implementation (--coef-source as_run)",
+ "reported_checkpoint": "iteration 42 (504,000 environment steps)",
+ "evaluation": {
+  "tool": "python -m rssm.final_eval --ppo-ckpt",
+  "partners": [
+   "BC_train",
+   "H_proxy"
+  ],
+  "episodes_per_partner_and_seat": 40,
+  "num_envs": 10,
+  "seed": 2026,
+  "horizon": 400
+ }
+}

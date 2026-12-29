@@ -1,0 +1,305 @@
+{
+ "tool": "analysis/tables/coordination_recovery_censor.py",
+ "cells": {
+  "cramped_room|HAWM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 10.999888091302518,
+   "recovery_uncensored_mean": 4.993112024853484,
+   "runs": 1912,
+   "censored_runs": 152,
+   "censored_share": 0.0794979079497908,
+   "mean_censored_value": 75.17105263157895
+  },
+  "cramped_room|HAWM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 8.68012773961678,
+   "recovery_uncensored_mean": 6.852924826937786,
+   "runs": 1796,
+   "censored_runs": 90,
+   "censored_share": 0.05011135857461024,
+   "mean_censored_value": 43.577777777777776
+  },
+  "cramped_room|HAWM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 8.761767821708759,
+   "recovery_uncensored_mean": 8.808662042420405,
+   "runs": 1828,
+   "censored_runs": 31,
+   "censored_share": 0.016958424507658644,
+   "mean_censored_value": 5.387096774193548
+  },
+  "cramped_room|HAWM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 16.532414832789843,
+   "recovery_uncensored_mean": 15.050501961357762,
+   "runs": 3289,
+   "censored_runs": 230,
+   "censored_share": 0.06993006993006994,
+   "mean_censored_value": 36.834782608695654
+  },
+  "cramped_room|HAWM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 8.596648753191547,
+   "recovery_uncensored_mean": 8.682084347986912,
+   "runs": 1395,
+   "censored_runs": 31,
+   "censored_share": 0.022222222222222223,
+   "mean_censored_value": 4.419354838709677
+  },
+  "cramped_room|WM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 6.0145571419456205,
+   "recovery_uncensored_mean": 6.052796145339288,
+   "runs": 2367,
+   "censored_runs": 47,
+   "censored_share": 0.019856358259400086,
+   "mean_censored_value": 3.9148936170212765
+  },
+  "cramped_room|WM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 6.377914647286483,
+   "recovery_uncensored_mean": 6.3544253409213365,
+   "runs": 2611,
+   "censored_runs": 52,
+   "censored_share": 0.01991574109536576,
+   "mean_censored_value": 8.038461538461538
+  },
+  "cramped_room|WM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 7.003767244806997,
+   "recovery_uncensored_mean": 6.9090865536145145,
+   "runs": 2226,
+   "censored_runs": 47,
+   "censored_share": 0.021114106019766397,
+   "mean_censored_value": 9.51063829787234
+  },
+  "cramped_room|WM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 9.094601913034776,
+   "recovery_uncensored_mean": 7.109446966496525,
+   "runs": 1330,
+   "censored_runs": 93,
+   "censored_share": 0.06992481203007518,
+   "mean_censored_value": 120.65591397849462
+  },
+  "cramped_room|WM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.986963481921784,
+   "recovery_uncensored_mean": 6.009434498249641,
+   "runs": 1545,
+   "censored_runs": 27,
+   "censored_share": 0.017475728155339806,
+   "mean_censored_value": 4.962962962962963
+  },
+  "coordination_ring|HAWM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.555714830316395,
+   "recovery_uncensored_mean": 5.356264927064174,
+   "runs": 1685,
+   "censored_runs": 45,
+   "censored_share": 0.026706231454005934,
+   "mean_censored_value": 17.844444444444445
+  },
+  "coordination_ring|HAWM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 4.543227779192463,
+   "recovery_uncensored_mean": 4.5595345420760065,
+   "runs": 1710,
+   "censored_runs": 41,
+   "censored_share": 0.023976608187134502,
+   "mean_censored_value": 4.804878048780488
+  },
+  "coordination_ring|HAWM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.139525349110235,
+   "recovery_uncensored_mean": 4.930384960124654,
+   "runs": 1878,
+   "censored_runs": 36,
+   "censored_share": 0.019169329073482427,
+   "mean_censored_value": 18.5
+  },
+  "coordination_ring|HAWM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 3.712886201536242,
+   "recovery_uncensored_mean": 3.733207552060329,
+   "runs": 1635,
+   "censored_runs": 14,
+   "censored_share": 0.00856269113149847,
+   "mean_censored_value": 1.0714285714285714
+  },
+  "coordination_ring|HAWM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 3.7576820633414103,
+   "recovery_uncensored_mean": 3.776819052097234,
+   "runs": 1865,
+   "censored_runs": 26,
+   "censored_share": 0.013941018766756031,
+   "mean_censored_value": 3.923076923076923
+  },
+  "coordination_ring|WM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 10.754766624381485,
+   "recovery_uncensored_mean": 7.707366139375617,
+   "runs": 1313,
+   "censored_runs": 96,
+   "censored_share": 0.07311500380807312,
+   "mean_censored_value": 98.29166666666667
+  },
+  "coordination_ring|WM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.262808452370976,
+   "recovery_uncensored_mean": 5.1923322903035025,
+   "runs": 2069,
+   "censored_runs": 40,
+   "censored_share": 0.01933301111648139,
+   "mean_censored_value": 7.45
+  },
+  "coordination_ring|WM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.960329668998616,
+   "recovery_uncensored_mean": 5.9485660660805095,
+   "runs": 1495,
+   "censored_runs": 31,
+   "censored_share": 0.02073578595317726,
+   "mean_censored_value": 5.741935483870968
+  },
+  "coordination_ring|WM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 5.21034432005028,
+   "recovery_uncensored_mean": 5.153224164794784,
+   "runs": 2055,
+   "censored_runs": 39,
+   "censored_share": 0.01897810218978102,
+   "mean_censored_value": 8.794871794871796
+  },
+  "coordination_ring|WM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 7.515023754904718,
+   "recovery_uncensored_mean": 7.398374945230003,
+   "runs": 2509,
+   "censored_runs": 47,
+   "censored_share": 0.018732562774013552,
+   "mean_censored_value": 14.340425531914894
+  },
+  "counter_circuit_o_1order|HAWM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 10.081333466272586,
+   "recovery_uncensored_mean": 9.813092601093452,
+   "runs": 962,
+   "censored_runs": 45,
+   "censored_share": 0.04677754677754678,
+   "mean_censored_value": 16.244444444444444
+  },
+  "counter_circuit_o_1order|HAWM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 13.56039899041447,
+   "recovery_uncensored_mean": 11.918245467721306,
+   "runs": 648,
+   "censored_runs": 82,
+   "censored_share": 0.12654320987654322,
+   "mean_censored_value": 50.34146341463415
+  },
+  "counter_circuit_o_1order|HAWM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 50.323547556683764,
+   "recovery_uncensored_mean": 24.526306724309016,
+   "runs": 2223,
+   "censored_runs": 1059,
+   "censored_share": 0.47638326585695007,
+   "mean_censored_value": 103.12559017941454
+  },
+  "counter_circuit_o_1order|HAWM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 28.436597419230292,
+   "recovery_uncensored_mean": 20.608060221472293,
+   "runs": 2022,
+   "censored_runs": 515,
+   "censored_share": 0.25469831849653807,
+   "mean_censored_value": 88.1378640776699
+  },
+  "counter_circuit_o_1order|HAWM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 22.487642689481373,
+   "recovery_uncensored_mean": 16.052548871843296,
+   "runs": 1284,
+   "censored_runs": 346,
+   "censored_share": 0.26947040498442365,
+   "mean_censored_value": 84.76589595375722
+  },
+  "counter_circuit_o_1order|WM|9456": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 18.87415523518856,
+   "recovery_uncensored_mean": 16.309191184319104,
+   "runs": 2081,
+   "censored_runs": 287,
+   "censored_share": 0.13791446419990389,
+   "mean_censored_value": 60.53658536585366
+  },
+  "counter_circuit_o_1order|WM|1887": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 21.59973425349947,
+   "recovery_uncensored_mean": 17.708289264553564,
+   "runs": 1120,
+   "censored_runs": 213,
+   "censored_share": 0.19017857142857142,
+   "mean_censored_value": 43.74178403755869
+  },
+  "counter_circuit_o_1order|WM|5578": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 15.211560746160334,
+   "recovery_uncensored_mean": 11.894910347217015,
+   "runs": 1042,
+   "censored_runs": 217,
+   "censored_share": 0.20825335892514396,
+   "mean_censored_value": 45.31797235023041
+  },
+  "counter_circuit_o_1order|WM|5987": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 15.818010880950107,
+   "recovery_uncensored_mean": 14.440534901744204,
+   "runs": 1466,
+   "censored_runs": 150,
+   "censored_share": 0.10231923601637108,
+   "mean_censored_value": 31.933333333333334
+  },
+  "counter_circuit_o_1order|WM|516": {
+   "games": 80,
+   "matches_coord_layout": 80,
+   "recovery_mean": 18.995770436091696,
+   "recovery_uncensored_mean": 16.72665489279026,
+   "runs": 1362,
+   "censored_runs": 219,
+   "censored_share": 0.16079295154185022,
+   "mean_censored_value": 47.05936073059361
+  }
+ }
+}

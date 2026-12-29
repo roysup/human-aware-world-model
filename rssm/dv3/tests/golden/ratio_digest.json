@@ -1,0 +1,69 @@
+{
+ "source": "dv3_stage1_reference_20261105/golden_v1_1/eager/ratio.npz",
+ "source_sha256": "79f8820832ad8ed313eae079ea3615ea04c61530ff4d89442da7950a81a33035",
+ "generator": "elements.when.Ratio (elements 3.22.4) as used in embodied/run/train.py:24-25, 70-73",
+ "batch_steps": 1024,
+ "last_step": 1000000,
+ "cases": {
+  "tr32_inc1": {
+   "train_ratio": 32,
+   "increment": 1,
+   "n": 31251,
+   "update_steps_sha256": "54264499bd8610d824d1814cd4255fbd5d98a16758ffdb0195bd8611fdbc163e",
+   "repeats_sha256": "751dd9bc893800bd2a7b3ccb36a8365800f47fd3a51e991b66be8aa308cfe5dd",
+   "repeats_sum": 31251,
+   "first_step": 0,
+   "last_step": 1000000
+  },
+  "tr32_inc8": {
+   "train_ratio": 32,
+   "increment": 8,
+   "n": 31251,
+   "update_steps_sha256": "54264499bd8610d824d1814cd4255fbd5d98a16758ffdb0195bd8611fdbc163e",
+   "repeats_sha256": "751dd9bc893800bd2a7b3ccb36a8365800f47fd3a51e991b66be8aa308cfe5dd",
+   "repeats_sum": 31251,
+   "first_step": 0,
+   "last_step": 1000000
+  },
+  "tr64_inc1": {
+   "train_ratio": 64,
+   "increment": 1,
+   "n": 62501,
+   "update_steps_sha256": "57da23dc2595aafc2792b4e246061c763be596b68c3863b51fec9191afdf44da",
+   "repeats_sha256": "85f3ba3f20e15e8220c7282d56be05525953a298a1b0bb01d71c32525386830f",
+   "repeats_sum": 62501,
+   "first_step": 0,
+   "last_step": 1000000
+  },
+  "tr64_inc8": {
+   "train_ratio": 64,
+   "increment": 8,
+   "n": 62501,
+   "update_steps_sha256": "57da23dc2595aafc2792b4e246061c763be596b68c3863b51fec9191afdf44da",
+   "repeats_sha256": "85f3ba3f20e15e8220c7282d56be05525953a298a1b0bb01d71c32525386830f",
+   "repeats_sum": 62501,
+   "first_step": 0,
+   "last_step": 1000000
+  },
+  "tr128_inc1": {
+   "train_ratio": 128,
+   "increment": 1,
+   "n": 125001,
+   "update_steps_sha256": "89e458c1f6e1b8f3ac947b1593954db4568cb6a51dfa79e1f7030a7515dc2e13",
+   "repeats_sha256": "ce2e7dd57f433ada1ff6559a7c27d94fbc55464704566f610dd6b75d640da0bf",
+   "repeats_sum": 125001,
+   "first_step": 0,
+   "last_step": 1000000
+  },
+  "tr128_inc8": {
+   "train_ratio": 128,
+   "increment": 8,
+   "n": 125001,
+   "update_steps_sha256": "89e458c1f6e1b8f3ac947b1593954db4568cb6a51dfa79e1f7030a7515dc2e13",
+   "repeats_sha256": "ce2e7dd57f433ada1ff6559a7c27d94fbc55464704566f610dd6b75d640da0bf",
+   "repeats_sum": 125001,
+   "first_step": 0,
+   "last_step": 1000000
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "recipe": "carroll_release_v1",
+ "updated": "2026-10-20T20:41:40",
+ "models": [
+  {
+   "file": "bc_train_seed1965.npz",
+   "sha256": "daf208dee33753a306072dc463aa2c4597f9e973994445dee226f255521c42e1",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "bc_train",
+   "seed": 1965,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30720,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16352,
+    "n_val": 2886,
+    "stream": "SeedSequence([1965, 85])",
+    "val_indices_sha256": "22fccf87906ce281b7ef7bed9af4e7cbb20b09eac12a40175b35485d4202c2a7"
+   }
+  },
+  {
+   "file": "bc_train_seed2652.npz",
+   "sha256": "924080a844c5f0ba01c068c8c7b9577b6d67445dcd88ab71cc2556a583e5f8bd",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "bc_train",
+   "seed": 2652,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30720,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16352,
+    "n_val": 2886,
+    "stream": "SeedSequence([2652, 85])",
+    "val_indices_sha256": "297e061cef529c599edc0d594995d73984cde51a308b7b0533923a91409d1ce7"
+   }
+  },
+  {
+   "file": "bc_train_seed5415.npz",
+   "sha256": "94266723af91590b0490eb34e3ec204de04fb408a0053991148614b79182d5ab",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "bc_train",
+   "seed": 5415,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30720,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16352,
+    "n_val": 2886,
+    "stream": "SeedSequence([5415, 85])",
+    "val_indices_sha256": "4167f4a592c847077d498e2c8b8abf354a5d243c70554ff395866ac0204ba49c"
+   }
+  },
+  {
+   "file": "bc_train_seed6440.npz",
+   "sha256": "4dc898c23864385c2fc298e13e8b2424bd40f245f7e697f03453007ba82c3df9",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "bc_train",
+   "seed": 6440,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30720,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16352,
+    "n_val": 2886,
+    "stream": "SeedSequence([6440, 85])",
+    "val_indices_sha256": "a0cbaad43271114573853804d3398cdb1996083d2cae69b1f61f9435eed2f003"
+   }
+  },
+  {
+   "file": "bc_train_seed6647.npz",
+   "sha256": "be88003515f19a2691f6b6143dabf4278cdb7d569152d78f5191d3a25b97e0e9",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "bc_train",
+   "seed": 6647,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30720,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16352,
+    "n_val": 2886,
+    "stream": "SeedSequence([6647, 85])",
+    "val_indices_sha256": "d50dfd46c09f650dd5e1bd3f229929459e7923b4a942182e137a5e59c5e03a5e"
+   }
+  },
+  {
+   "file": "h_proxy_seed1965.npz",
+   "sha256": "db1731ec653427a3c87901c7a297c6192b3577ec81e106914cb52380b16d421a",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "h_proxy",
+   "seed": 1965,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30480,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16255,
+    "n_val": 2869,
+    "stream": "SeedSequence([1965, 85])",
+    "val_indices_sha256": "5020471428dd9da601735d403c58261be8fa2c93fde610d79aa821d77eea45fc"
+   }
+  },
+  {
+   "file": "h_proxy_seed2652.npz",
+   "sha256": "ad2efd842687660e75b7bbddbb1a0578471bf28b585bcd9f4b7e804e61aee541",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "h_proxy",
+   "seed": 2652,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30480,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16255,
+    "n_val": 2869,
+    "stream": "SeedSequence([2652, 85])",
+    "val_indices_sha256": "af0a93b5f5047b3e7505c31e1f35cd72ad6837cb157930a7e7790cc90ba397c7"
+   }
+  },
+  {
+   "file": "h_proxy_seed5415.npz",
+   "sha256": "a873324178564bb75788f490b8356c054f8ae7c8eae32cf76d99b53477417b62",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "h_proxy",
+   "seed": 5415,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30480,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16255,
+    "n_val": 2869,
+    "stream": "SeedSequence([5415, 85])",
+    "val_indices_sha256": "0e5de1bda0262ff1ddfb5111c0a91164efac531da431cd8fd3f9fe94bedfbe84"
+   }
+  },
+  {
+   "file": "h_proxy_seed6440.npz",
+   "sha256": "493debe42eacdcbb17d6df8099cf23acb18f56ff34e59b5bc86e6a7567e21903",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "h_proxy",
+   "seed": 6440,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30480,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16255,
+    "n_val": 2869,
+    "stream": "SeedSequence([6440, 85])",
+    "val_indices_sha256": "d6c07cb2d42a9a0bc92836bd631771267688288410ff0f567f8b3b4fae9c8010"
+   }
+  },
+  {
+   "file": "h_proxy_seed6647.npz",
+   "sha256": "71b28fcc81b067f2bab9fd554ce8692fcd78a9429324f4b3c4db7f4c12ef183d",
+   "recipe": "carroll_release_v1",
+   "layout": "coordination_ring",
+   "dataset": "h_proxy",
+   "seed": 6647,
+   "epochs": 120,
+   "feature_mode": "corrected",
+   "n_gradient_steps": 30480,
+   "split": {
+    "method": "random permutation over the pooled samples of both players (timestep level), redrawn per seed; validation part logged only",
+    "train_fraction": 0.85,
+    "n_train": 16255,
+    "n_val": 2869,
+    "stream": "SeedSequence([6647, 85])",
+    "val_indices_sha256": "8200f01e62ead8f8f8f49e61a12f7365ab4926fa62c535d7b92f8544f5a6c49c"
+   }
+  }
+ ]
+}

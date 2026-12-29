@@ -1,0 +1,157 @@
+{
+ "layout": "coordination_ring",
+ "status": "approved",
+ "selected_by": "the authors",
+ "selected_on": "2026-10-21",
+ "selection_method": "manual choice by the authors, as in Carroll et al. (2019), Appendix A",
+ "stated_basis": "Shortlisted from the 100-game self-play of all candidates, considering competence, seat-specific behaviour and Carroll's preference for an H_proxy slightly better than BC_train; confirmed after Carroll's 40-game selected-pair evaluation.",
+ "not_used": "No PPO_BC, WM or HAWM result was used (none existed under this protocol).",
+ "eligible_pairs": "all 25 BC_train x H_proxy pairings (no restriction beyond Carroll's)",
+ "bc_train": {
+  "file": "bc_train_seed5415.npz",
+  "path": "bc_models/carroll_recipe_coordination_ring/bc_train_seed5415.npz",
+  "sha256": "94266723af91590b0490eb34e3ec204de04fb408a0053991148614b79182d5ab",
+  "seed": 5415,
+  "dataset": "bc_train",
+  "recipe": "carroll_release_v1",
+  "rng_scheme": "seed_only_v1",
+  "epochs": 120,
+  "trained": "2026-10-20T20:37:51",
+  "selfplay_100": {
+   "mean": 85.2,
+   "se": 2.4390758309431275,
+   "sd": 24.390758309431277,
+   "median": 80.0,
+   "min": 20.0,
+   "max": 120.0,
+   "frac_zero": 0.0,
+   "soups_per_game": 4.26,
+   "p0_delivery_share": 0.5,
+   "n_games": 100,
+   "eval_seed": 64,
+   "record": "bc_models/carroll_recipe_coordination_ring/selfplay/bc_train_seed5415.json",
+   "record_sha256": "ce28fc0a497a57190a9423939e2fd155311c290d4f4555cc08c7e5f7de04f792",
+   "per_seat_deliveries_per_game": [
+    2.13,
+    2.13
+   ]
+  }
+ },
+ "h_proxy": {
+  "file": "h_proxy_seed6440.npz",
+  "path": "bc_models/carroll_recipe_coordination_ring/h_proxy_seed6440.npz",
+  "sha256": "493debe42eacdcbb17d6df8099cf23acb18f56ff34e59b5bc86e6a7567e21903",
+  "seed": 6440,
+  "dataset": "h_proxy",
+  "recipe": "carroll_release_v1",
+  "rng_scheme": "seed_only_v1",
+  "epochs": 120,
+  "trained": "2026-10-20T20:40:55",
+  "selfplay_100": {
+   "mean": 87.4,
+   "se": 2.3894549482036593,
+   "sd": 23.89454948203659,
+   "median": 100.0,
+   "min": 0.0,
+   "max": 120.0,
+   "frac_zero": 0.02,
+   "soups_per_game": 4.37,
+   "p0_delivery_share": 0.459954233409611,
+   "n_games": 100,
+   "eval_seed": 64,
+   "record": "bc_models/carroll_recipe_coordination_ring/selfplay/h_proxy_seed6440.json",
+   "record_sha256": "5db83918d1f24ecca134893ab844ec7107886de236fd0754f242ef7d0f4036ab",
+   "per_seat_deliveries_per_game": [
+    2.01,
+    2.36
+   ]
+  }
+ },
+ "pair_evaluation_40": {
+  "protocol": "Carroll NB cell 14 / bc_experiments.evaluate_bc_models: each model in self-play, then BC_train in P0 and in P1 with H_proxy",
+  "eval_seed": 8,
+  "n_games_per_condition": 40,
+  "record": "bc_models/carroll_recipe_coordination_ring/review/paireval_bc_train_seed5415__h_proxy_seed6440.json",
+  "record_sha256": "a161a67a57b7c3451eb4e751ab2038df2410b253d59fd187f0c05816e430e49a",
+  "conditions": {
+   "bc_train_selfplay": {
+    "seat0": "bc_train_seed5415",
+    "seat1": "bc_train_seed5415",
+    "mean": 81.0,
+    "se": 3.647970985039808,
+    "sd": 23.071794301867644,
+    "median": 80.0,
+    "min": 20.0,
+    "max": 100.0,
+    "frac_zero": 0.0,
+    "soups_per_game": 4.05,
+    "p0_delivery_share": 0.5061728395061729,
+    "n_games": 40,
+    "per_seat_deliveries_per_game": [
+     2.05,
+     2.0
+    ]
+   },
+   "h_proxy_selfplay": {
+    "seat0": "h_proxy_seed6440",
+    "seat1": "h_proxy_seed6440",
+    "mean": 81.0,
+    "se": 5.06116435372184,
+    "sd": 32.00961394043022,
+    "median": 80.0,
+    "min": 0.0,
+    "max": 120.0,
+    "frac_zero": 0.075,
+    "soups_per_game": 4.05,
+    "p0_delivery_share": 0.4691358024691358,
+    "n_games": 40,
+    "per_seat_deliveries_per_game": [
+     1.9,
+     2.15
+    ]
+   },
+   "bc_train_P0": {
+    "seat0": "bc_train_seed5415",
+    "seat1": "h_proxy_seed6440",
+    "mean": 71.0,
+    "se": 5.35652011032421,
+    "sd": 33.87760776224182,
+    "median": 80.0,
+    "min": 0.0,
+    "max": 120.0,
+    "frac_zero": 0.075,
+    "soups_per_game": 3.55,
+    "p0_delivery_share": 0.528169014084507,
+    "n_games": 40,
+    "per_seat_deliveries_per_game": [
+     1.875,
+     1.675
+    ]
+   },
+   "h_proxy_P0": {
+    "seat0": "h_proxy_seed6440",
+    "seat1": "bc_train_seed5415",
+    "mean": 78.5,
+    "se": 4.436879245133615,
+    "sd": 28.061288235501546,
+    "median": 80.0,
+    "min": 0.0,
+    "max": 120.0,
+    "frac_zero": 0.025,
+    "soups_per_game": 3.925,
+    "p0_delivery_share": 0.49044585987261147,
+    "n_games": 40,
+    "per_seat_deliveries_per_game": [
+     1.925,
+     2.0
+    ]
+   }
+  }
+ },
+ "same_seed_pair": false,
+ "records_not_used": {
+  "selection.json": "rule-v1 proposal of 20 Oct 2026 (record only)",
+  "crossplay_*.json": "rule-v1 cross-play (record only)"
+ },
+ "recorded": "2026-10-21T00:55:09"
+}

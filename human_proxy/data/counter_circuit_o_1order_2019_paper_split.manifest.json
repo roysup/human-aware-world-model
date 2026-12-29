@@ -1,0 +1,156 @@
+{
+  "description": "Carroll et al. 2019 counter_circuit_o_1order BC_train / H_proxy split (paper split, exact).",
+  "layout": "counter_circuit_o_1order",
+  "layout_2019": "random3",
+  "human_data_layout": "random3",
+  "source_membership": "human_aware_rl@55c37ae data/human/anonymized/clean_{train,test}_trials.pkl",
+  "source_states": "overcooked_ai cleaned/2019_hh_trials_all.pickle (trial_id = 5*session + 3)",
+  "filter": "leader records, reward_norm_total >= 180 (20 per soup, full ~1200-step game)",
+  "split_rule": "session-level, random.shuffle after seed 1884, ceil(n/2) train",
+  "action_index": "0 N, 1 S, 2 E, 3 W, 4 STAY, 5 INTERACT",
+  "frozen_data_file": "counter_circuit_o_1order_2019_paper_split.jsonl.gz",
+  "frozen_data_format": "gzip JSON lines: [split, session, trial_id, t, state_json, a0, a1]",
+  "frozen_data_sha256": "3471346195b2d910288444f9c81d5a064dd3a43d26deee5f1c2415e106b152e3",
+  "content_sha256": "b1f14129835f030fe1cfc6bcdd66f88895a563b2dc94cd77affbea479d680e13",
+  "n_joint_timesteps": {
+    "bc_train": 9627,
+    "h_proxy": 8344
+  },
+  "games": [
+    {
+      "split": "bc_train",
+      "session": 2,
+      "modern_trial_id": 13,
+      "length": 1204,
+      "reward_20_per_soup": 340.0,
+      "sha256_joint_actions": "c26120a2a385ad0a2e641f7dcb66ad49d8d12c469e79f820e15cf1792cb7f97c",
+      "sha256_modern_states": "1c27e445565eb79a371977a65b7f2de06762d5b351dc02fe0466b56e9c546689"
+    },
+    {
+      "split": "bc_train",
+      "session": 4,
+      "modern_trial_id": 23,
+      "length": 1204,
+      "reward_20_per_soup": 200.0,
+      "sha256_joint_actions": "5a0327399d145972e0ca747e71431014824980ff2deede8dfcd16c3fae9930c6",
+      "sha256_modern_states": "40775bc348c759fd57be0cd1fff53de8db47f9e89200f2037dfeb59d76e7ae65"
+    },
+    {
+      "split": "bc_train",
+      "session": 13,
+      "modern_trial_id": 68,
+      "length": 1204,
+      "reward_20_per_soup": 200.0,
+      "sha256_joint_actions": "aa0a6afc4f4f3b0b63ed18c6a93d4ef10763c13c8b3e925938a713dcc5d496ad",
+      "sha256_modern_states": "872b266de1b73688d146a2ed5f6182c30aad332277c1f8998e9a8bd6f238f88d"
+    },
+    {
+      "split": "bc_train",
+      "session": 15,
+      "modern_trial_id": 78,
+      "length": 1199,
+      "reward_20_per_soup": 260.0,
+      "sha256_joint_actions": "a8af64b74ec8fb12a11c7e79012a0c87e2da176cf93f8b1599ea4d75d7fef596",
+      "sha256_modern_states": "edcacf580d588bc56b923a01a667fce2722650b523d6c9e76e33fa3a67e39050"
+    },
+    {
+      "split": "bc_train",
+      "session": 16,
+      "modern_trial_id": 83,
+      "length": 1204,
+      "reward_20_per_soup": 180.0,
+      "sha256_joint_actions": "f8c43460d84de24993eeca32df7f1eb375b0885f35055bc2c83209fe909167ca",
+      "sha256_modern_states": "dbe6cc261e7eae0ec09df51165fdbca54d0255e16cd3c56bf291ed6a05251635"
+    },
+    {
+      "split": "bc_train",
+      "session": 17,
+      "modern_trial_id": 88,
+      "length": 1204,
+      "reward_20_per_soup": 240.0,
+      "sha256_joint_actions": "346f67f1e0583d1982a95d15fcf11a18d9b487202b84fed17f9b41ac383b0d0c",
+      "sha256_modern_states": "d601e27fdf03b69ba4831207eed94ca92aacc589b1db4216e17128d8bf692f7c"
+    },
+    {
+      "split": "bc_train",
+      "session": 19,
+      "modern_trial_id": 98,
+      "length": 1204,
+      "reward_20_per_soup": 220.0,
+      "sha256_joint_actions": "d35916c566b61b984a0f195129ea179ffed631fc268bbda93f6199377212ec6a",
+      "sha256_modern_states": "275679456f1b58c1d232cd29031b9ce73d8e4bfa114ffc1be0d1c705c85248fa"
+    },
+    {
+      "split": "bc_train",
+      "session": 20,
+      "modern_trial_id": 103,
+      "length": 1204,
+      "reward_20_per_soup": 280.0,
+      "sha256_joint_actions": "df31701dee8ac135c9177fa5ebe35cebf97bbb32eb190b56f3a2eca7042867a2",
+      "sha256_modern_states": "64f15d8134c386db9f5cc449efb5a7432732c55d4939f9ef32e802cc8ff1f709"
+    },
+    {
+      "split": "h_proxy",
+      "session": 1,
+      "modern_trial_id": 8,
+      "length": 1204,
+      "reward_20_per_soup": 320.0,
+      "sha256_joint_actions": "1c0557e96110d09633d04b89999257465d52dc706205211deed977bd70aadaa9",
+      "sha256_modern_states": "9fbf7aa82441e6d5349edad56cd34cc2020937868e7b88d0faabc6919d66387b"
+    },
+    {
+      "split": "h_proxy",
+      "session": 3,
+      "modern_trial_id": 18,
+      "length": 1204,
+      "reward_20_per_soup": 200.0,
+      "sha256_joint_actions": "8260a683f01ca6754ba6345e5e30a8242ac4b7326e86cc66d9e533d2274dcf2b",
+      "sha256_modern_states": "37654ca58bb3485f4f135d97ed57216ebff7e2a07d1689ee17776f7961247190"
+    },
+    {
+      "split": "h_proxy",
+      "session": 10,
+      "modern_trial_id": 53,
+      "length": 1204,
+      "reward_20_per_soup": 280.0,
+      "sha256_joint_actions": "15e49163d445d7dc8212add6a15ce6526b09179562207ad729a27fa03cc3d47c",
+      "sha256_modern_states": "ecfe4d8abaa5bb32f4a578c7b098e0f65c91cd338e3fbcd81f24f409d4e3175b"
+    },
+    {
+      "split": "h_proxy",
+      "session": 11,
+      "modern_trial_id": 58,
+      "length": 1204,
+      "reward_20_per_soup": 280.0,
+      "sha256_joint_actions": "6bdf1fd4a827a99ed627e9e5acc8483924f84138cfd9b617f076d3696b2f0485",
+      "sha256_modern_states": "efccb4a12d6ada09f8b80d3a6f7d8754e7ff173a9d03a0d3b78686c2d0c596d1"
+    },
+    {
+      "split": "h_proxy",
+      "session": 12,
+      "modern_trial_id": 63,
+      "length": 1204,
+      "reward_20_per_soup": 200.0,
+      "sha256_joint_actions": "d469ae4dbac634c625ac8c7b40fa1bf015c08b2d7124863cb439ea7e064fcefd",
+      "sha256_modern_states": "b8211e88df85112f23519cec15a214b49f3d50c7fd8aa0af2cfb60f6df8a7e4b"
+    },
+    {
+      "split": "h_proxy",
+      "session": 18,
+      "modern_trial_id": 93,
+      "length": 1192,
+      "reward_20_per_soup": 240.0,
+      "sha256_joint_actions": "aa50abf792d6545836f7390e922d3b96d2347019d927827cf05169008be4e045",
+      "sha256_modern_states": "0b79662afe1241f97eb69121900b085f44b80c9628fa854445f4f04c7087795d"
+    },
+    {
+      "split": "h_proxy",
+      "session": 22,
+      "modern_trial_id": 113,
+      "length": 1132,
+      "reward_20_per_soup": 220.0,
+      "sha256_joint_actions": "792cc70c5a0ed478b6faa0dd1aca6aeba10633b849877ecb67575101765f091b",
+      "sha256_modern_states": "6a143b499cd993575092d6edb8e49daaa599659955c1708140eed1b698a02a68"
+    }
+  ]
+}

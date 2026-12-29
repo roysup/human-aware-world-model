@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or the released results, please cite the paper below."
+title: "Human-Aware World Models (HAWM)"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/roysup/human-aware-world-model"
+authors:
+  - family-names: Roy
+    given-names: Supriya
+  - family-names: Palade
+    given-names: Vasile
+  - family-names: Brusey
+    given-names: James
+  - family-names: Dazeley
+    given-names: Richard
+preferred-citation:
+  type: article
+  title: "Human-Aware World Models for Astronaut-AI Teaming: A Conceptual Framework, Proof of Concept, and Research Agenda"
+  authors:
+    - family-names: Roy
+      given-names: Supriya
+    - family-names: Palade
+      given-names: Vasile
+    - family-names: Brusey
+      given-names: James
+    - family-names: Dazeley
+      given-names: Richard
+  year: 2026

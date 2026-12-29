@@ -1,0 +1,165 @@
+{
+  "description": "Carroll et al. 2019 coordination_ring BC_train / H_proxy split (paper split, exact).",
+  "layout": "coordination_ring",
+  "layout_2019": "random1",
+  "human_data_layout": "coordination_ring",
+  "source_membership": "human_aware_rl@55c37ae data/human/anonymized/clean_{train,test}_trials.pkl",
+  "source_states": "overcooked_ai cleaned/2019_hh_trials_all.pickle (trial_id = 5*session + 2)",
+  "filter": "leader records, reward_norm_total >= 150 (20 per soup, full ~1200-step game)",
+  "split_rule": "session-level, random.shuffle after seed 1884, ceil(n/2) train",
+  "action_index": "0 N, 1 S, 2 E, 3 W, 4 STAY, 5 INTERACT",
+  "frozen_data_file": "coordination_ring_2019_paper_split.jsonl.gz",
+  "frozen_data_format": "gzip JSON lines: [split, session, trial_id, t, state_json, a0, a1]",
+  "frozen_data_sha256": "807a7016d6879e2cbb9a5790417b324401c4445223cce657dc6403f9eea255ca",
+  "content_sha256": "4f72ea9aea7da35b44ba87928ee50f8bbde15667d58c97b4018f23e9152d65c5",
+  "n_joint_timesteps": {
+    "bc_train": 9619,
+    "h_proxy": 9562
+  },
+  "games": [
+    {
+      "split": "bc_train",
+      "session": 1,
+      "modern_trial_id": 7,
+      "length": 1204,
+      "reward_20_per_soup": 360.0,
+      "sha256_joint_actions": "4dcf75462c231827d07ea0b75c4ea40a43d5797164a2eef73e19779f32749c04",
+      "sha256_modern_states": "17c63a41c25be0f7e9d356ee09958f5613f69d6dd2f932fb3786cf41d053717c"
+    },
+    {
+      "split": "bc_train",
+      "session": 2,
+      "modern_trial_id": 12,
+      "length": 1204,
+      "reward_20_per_soup": 420.0,
+      "sha256_joint_actions": "7088ac3d30d6f731cc107135f3cbd9e35eb2248ecffac5ca80fec6a007360916",
+      "sha256_modern_states": "35692c2d3ef8af15c19a4b1fd06b9a57723e887d24074fea18c38eee25b6eb9b"
+    },
+    {
+      "split": "bc_train",
+      "session": 3,
+      "modern_trial_id": 17,
+      "length": 1204,
+      "reward_20_per_soup": 340.0,
+      "sha256_joint_actions": "ebbd03d70ef2bc83ae6681135d2644fac4209d640e2f8e19b8698ef795c04c59",
+      "sha256_modern_states": "11aca7238a63a16d039ded825c98783b1fcc2670b4777987d27d87ab72fcd3f6"
+    },
+    {
+      "split": "bc_train",
+      "session": 11,
+      "modern_trial_id": 57,
+      "length": 1204,
+      "reward_20_per_soup": 340.0,
+      "sha256_joint_actions": "a86976d564306767f1e32a81b28fadf804e5f732a66f4ba6b395f7abe361593e",
+      "sha256_modern_states": "beb7d1507bcd1f530629d5f35fc71cad80c5f674013c23fb331768e7bd969721"
+    },
+    {
+      "split": "bc_train",
+      "session": 12,
+      "modern_trial_id": 62,
+      "length": 1204,
+      "reward_20_per_soup": 180.0,
+      "sha256_joint_actions": "adb128293685ab33facf91b3f47e6a141a0e995ba10cb6a7b2a7069c9e42880a",
+      "sha256_modern_states": "00ffb194e78c5dc7e372108c854613e2b7306fc1aa79ceb269c82127373f26ee"
+    },
+    {
+      "split": "bc_train",
+      "session": 14,
+      "modern_trial_id": 72,
+      "length": 1204,
+      "reward_20_per_soup": 240.0,
+      "sha256_joint_actions": "d9b3df578ec8c1e1f9106c1ff06cf47460d6bad96b9cf5becea2869a2d318fc3",
+      "sha256_modern_states": "d7852dec1c3dd8857ec8e34984ce782e886660599a19ae4024c14a2734ff5eab"
+    },
+    {
+      "split": "bc_train",
+      "session": 17,
+      "modern_trial_id": 87,
+      "length": 1204,
+      "reward_20_per_soup": 280.0,
+      "sha256_joint_actions": "511b28914a041282d7520ff1861b497802cc85c16f20b6f0747337a86337d4f1",
+      "sha256_modern_states": "e0f546793f670871df934791c5949c0b6d8e34e382d7f364cd08b19e51e6fbb0"
+    },
+    {
+      "split": "bc_train",
+      "session": 18,
+      "modern_trial_id": 92,
+      "length": 1191,
+      "reward_20_per_soup": 280.0,
+      "sha256_joint_actions": "8cc0e598828bf871e78ff965b37868fa9e6d0debb6706212fbdfeb79d21a70bd",
+      "sha256_modern_states": "236aebfe4a899137013aee2a6c8252c51594d8fa6c41fba854d0ceb1db9cb76e"
+    },
+    {
+      "split": "h_proxy",
+      "session": 4,
+      "modern_trial_id": 22,
+      "length": 1204,
+      "reward_20_per_soup": 300.0,
+      "sha256_joint_actions": "d961b270957ef482ce5047bf83dbdc5b0be2e6fbbef5f88b2677a9062bdbd6ae",
+      "sha256_modern_states": "e7b6d095cb535367289f3b5e63ff5a3efdac77069490a06ba632739395e6f891"
+    },
+    {
+      "split": "h_proxy",
+      "session": 10,
+      "modern_trial_id": 52,
+      "length": 1204,
+      "reward_20_per_soup": 320.0,
+      "sha256_joint_actions": "c25ef147cd9cf5817699588081dc60d8ed1129fce7f7e3ddfd9838fe57cb27a4",
+      "sha256_modern_states": "50cf0d54e4bbf22ed8f28455d8b492043d6aed85edaa80ceec34716830418d34"
+    },
+    {
+      "split": "h_proxy",
+      "session": 13,
+      "modern_trial_id": 67,
+      "length": 1204,
+      "reward_20_per_soup": 160.0,
+      "sha256_joint_actions": "80c3627f5cfe9aed516157a1f9202415da74c05c4534d6dcda2c9b3a6cdf6efc",
+      "sha256_modern_states": "d6bbaacf4628d155c464be477f2d31362f8a836472bf0e05006302644d56df82"
+    },
+    {
+      "split": "h_proxy",
+      "session": 15,
+      "modern_trial_id": 77,
+      "length": 1199,
+      "reward_20_per_soup": 360.0,
+      "sha256_joint_actions": "cdbdee7b8a643382215b06556ae99b19be3c6660a489a2361e76ebbbbb4887a0",
+      "sha256_modern_states": "4179955c1a93816235005f7dccbeb91e1211264838151ec7669fcff3c2b17388"
+    },
+    {
+      "split": "h_proxy",
+      "session": 16,
+      "modern_trial_id": 82,
+      "length": 1204,
+      "reward_20_per_soup": 260.0,
+      "sha256_joint_actions": "f381dcbdcfdddacfbc8ccfd7ce550aa33560581435c40e6a4b87513b76f41ff4",
+      "sha256_modern_states": "d676752035f5ceffd519a33312cc9b60ecc58c92e49b287bb9d74224e381f02e"
+    },
+    {
+      "split": "h_proxy",
+      "session": 19,
+      "modern_trial_id": 97,
+      "length": 1204,
+      "reward_20_per_soup": 360.0,
+      "sha256_joint_actions": "d585d8f90873fa1949a8b0b68ff0a53f2b7133e850af611c0905d8f33bcbac42",
+      "sha256_modern_states": "f8360c49eda38f4e80d80d1105bebb4c1f88c66f489d7198272b22c48675aa2e"
+    },
+    {
+      "split": "h_proxy",
+      "session": 20,
+      "modern_trial_id": 102,
+      "length": 1204,
+      "reward_20_per_soup": 360.0,
+      "sha256_joint_actions": "a13254ea88885a3320f75c83e4165422be49810ab187439dd28709b58a7d633d",
+      "sha256_modern_states": "54b5df42f3ad7591c1c1e6c73efa585588ebb14daeff8bd587645b140daedfe5"
+    },
+    {
+      "split": "h_proxy",
+      "session": 22,
+      "modern_trial_id": 112,
+      "length": 1139,
+      "reward_20_per_soup": 340.0,
+      "sha256_joint_actions": "882c36fd0748d77dd3dbe3305f4bac79543604c22c324eef258a498a6d97c79e",
+      "sha256_modern_states": "a1ffdebda12b6eeb8d4a6c9f9d7c615a92becfc167009599dc62389d5b78e4b7"
+    }
+  ]
+}

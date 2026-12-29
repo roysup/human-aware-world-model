@@ -1,0 +1,493 @@
+{
+ "dyn/dyngru/bias": {
+  "shape": [
+   6144
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/dyngru/kernel": {
+  "shape": [
+   8,
+   256,
+   768
+  ],
+  "fanin_dv3": 2048,
+  "mean": -1.8047861658487818e-06,
+  "std": 0.022089621052145958,
+  "expected_std": 0.022096168810462447,
+  "min": -0.05023956298828125,
+  "max": 0.0502391941845417
+ },
+ "dyn/dynhid0/bias": {
+  "shape": [
+   2048
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/dynhid0/kernel": {
+  "shape": [
+   8,
+   1024,
+   256
+  ],
+  "fanin_dv3": 8192,
+  "mean": 6.837243290647166e-06,
+  "std": 0.011048773303627968,
+  "expected_std": 0.011048084405231223,
+  "min": -0.02511996403336525,
+  "max": 0.02511993981897831
+ },
+ "dyn/dynhid0norm/scale": {
+  "shape": [
+   2048
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/dynin0/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/dynin0/kernel": {
+  "shape": [
+   2048,
+   256
+  ],
+  "fanin_dv3": 2048,
+  "mean": 2.3190773390524555e-06,
+  "std": 0.02210422046482563,
+  "expected_std": 0.022096168810462447,
+  "min": -0.050239820033311844,
+  "max": 0.050239820033311844
+ },
+ "dyn/dynin0norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/dynin1/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/dynin1/kernel": {
+  "shape": [
+   512,
+   256
+  ],
+  "fanin_dv3": 512,
+  "mean": -5.4404699767474085e-06,
+  "std": 0.044311027973890305,
+  "expected_std": 0.04419233762092489,
+  "min": -0.10047899931669235,
+  "max": 0.10047722607851028
+ },
+ "dyn/dynin1norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/dynin2/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/dynin2/kernel": {
+  "shape": [
+   12,
+   256
+  ],
+  "fanin_dv3": 12,
+  "mean": -0.006211852189153433,
+  "std": 0.2945828437805176,
+  "expected_std": 0.2886631405655112,
+  "min": -0.6543908715248108,
+  "max": 0.6533023118972778
+ },
+ "dyn/dynin2norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/obs0/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/obs0/kernel": {
+  "shape": [
+   2432,
+   256
+  ],
+  "fanin_dv3": 2432,
+  "mean": -1.0578070941846818e-05,
+  "std": 0.020287346094846725,
+  "expected_std": 0.02027683513352024,
+  "min": -0.04610292986035347,
+  "max": 0.04610303416848183
+ },
+ "dyn/obs0norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/obslogit/bias": {
+  "shape": [
+   512
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/obslogit/kernel": {
+  "shape": [
+   256,
+   512
+  ],
+  "fanin_dv3": 256,
+  "mean": 0.0002591154188849032,
+  "std": 0.0624394454061985,
+  "expected_std": 0.06249740321648274,
+  "min": -0.14207439124584198,
+  "max": 0.14209941029548645
+ },
+ "dyn/prior0/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/prior0/kernel": {
+  "shape": [
+   2048,
+   256
+  ],
+  "fanin_dv3": 2048,
+  "mean": -5.168353527551517e-05,
+  "std": 0.022085098549723625,
+  "expected_std": 0.022096168810462447,
+  "min": -0.050238873809576035,
+  "max": 0.05023897811770439
+ },
+ "dyn/prior0norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/prior1/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/prior1/kernel": {
+  "shape": [
+   256,
+   256
+  ],
+  "fanin_dv3": 256,
+  "mean": 0.0001259216951439157,
+  "std": 0.06242349371314049,
+  "expected_std": 0.06249740321648274,
+  "min": -0.1420729011297226,
+  "max": 0.14203999936580658
+ },
+ "dyn/prior1norm/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "dyn/priorlogit/bias": {
+  "shape": [
+   512
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "dyn/priorlogit/kernel": {
+  "shape": [
+   256,
+   512
+  ],
+  "fanin_dv3": 256,
+  "mean": 4.9737314839148894e-05,
+  "std": 0.062478259205818176,
+  "expected_std": 0.06249740321648274,
+  "min": -0.1420937180519104,
+  "max": 0.1420866698026657
+ },
+ "pol/head/ego/logits/bias": {
+  "shape": [
+   6
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "pol/head/ego/logits/kernel": {
+  "shape": [
+   256,
+   6
+  ],
+  "fanin_dv3": 256,
+  "mean": 1.7154592569568194e-05,
+  "std": 0.0006399463745765388,
+  "expected_std": 0.0006249740321648275,
+  "min": -0.0014125877059996128,
+  "max": 0.0014204237377271056
+ },
+ "pol/mlp/linear0/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "pol/mlp/linear0/kernel": {
+  "shape": [
+   2560,
+   256
+  ],
+  "fanin_dv3": 2560,
+  "mean": -3.655600085039623e-05,
+  "std": 0.01975249871611595,
+  "expected_std": 0.01976341420100188,
+  "min": -0.04493557661771774,
+  "max": 0.04493468254804611
+ },
+ "pol/mlp/linear1/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "pol/mlp/linear1/kernel": {
+  "shape": [
+   256,
+   256
+  ],
+  "fanin_dv3": 256,
+  "mean": -0.0006160118500702083,
+  "std": 0.062615305185318,
+  "expected_std": 0.06249740321648274,
+  "min": -0.14207708835601807,
+  "max": 0.14198175072669983
+ },
+ "pol/mlp/linear2/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "pol/mlp/linear2/kernel": {
+  "shape": [
+   256,
+   256
+  ],
+  "fanin_dv3": 256,
+  "mean": -0.00010786845814436674,
+  "std": 0.0626203790307045,
+  "expected_std": 0.06249740321648274,
+  "min": -0.14208246767520905,
+  "max": 0.1420806646347046
+ },
+ "pol/mlp/norm0/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "pol/mlp/norm1/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "pol/mlp/norm2/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ },
+ "rew/head/logits/bias": {
+  "shape": [
+   255
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "rew/head/logits/kernel": {
+  "shape": [
+   256,
+   255
+  ],
+  "fanin_dv3": 256,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": 0.0,
+  "min": -0.0,
+  "max": -0.0
+ },
+ "rew/mlp/linear0/bias": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 0.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 0.0,
+  "max": 0.0
+ },
+ "rew/mlp/linear0/kernel": {
+  "shape": [
+   2560,
+   256
+  ],
+  "fanin_dv3": 2560,
+  "mean": -1.932963186845882e-06,
+  "std": 0.01976592466235161,
+  "expected_std": 0.01976341420100188,
+  "min": -0.044935960322618484,
+  "max": 0.04493553936481476
+ },
+ "rew/mlp/norm0/scale": {
+  "shape": [
+   256
+  ],
+  "fanin_dv3": 1,
+  "mean": 1.0,
+  "std": 0.0,
+  "expected_std": null,
+  "min": 1.0,
+  "max": 1.0
+ }
+}

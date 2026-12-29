@@ -1,0 +1,29 @@
+name: hawm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      # PyTorch 2.5.1 as in the reported runs (CUDA 12.1 build); for another CUDA version or CPU only, install the
+      # matching 2.5.1 build from https://pytorch.org before creating the environment.
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.5.1
+      - numpy==1.26.4
+      - scipy==1.15.3
+      - pandas==1.5.3
+      - matplotlib==3.10.9
+      - scikit-learn==1.7.2
+      - dill==0.4.1
+      - tqdm==4.67.3
+      - gymnasium==1.3.0
+      - pygame==2.6.1
+      - opencv-python==4.11.0.86
+      - ipython==8.39.0
+      - ipywidgets==8.1.8
+      - tensorboard==2.20.0
+      - pytest==9.1.1
+      # Overcooked-AI at the commit used in the experiments (its web-demo dependencies are not needed)
+      - overcooked-ai @ git+https://github.com/HumanCompatibleAI/overcooked_ai.git@739950a079cdaed5a44fcc662efc40244c205d06
+      # optional: only for refitting UMAP embeddings (analysis/figures/*.py --recompute-umap)
+      - umap-learn==0.6.0
