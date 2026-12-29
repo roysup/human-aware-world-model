@@ -2,7 +2,7 @@
 
 Data: results/coordination/replays/<model>_<layout>_s<seed>_500k_replays.json.gz (WM and HAWM, 3 layouts, 5 seeds;
 conditions h_proxy|P0 and h_proxy|P1, 40 games each). The replay tool is diagnostics/coordination/coord_layout.py; it
-imports env_utils from the repository root. overcooked_ai must be importable (pip install, or PYTHONPATH=<overcooked_ai>/src).
+imports overcooked.environment from the repository root. overcooked_ai must be importable (pip install, or PYTHONPATH=<overcooked_ai>/src).
 """
 import gzip
 import hashlib
@@ -22,7 +22,7 @@ LAYOUTS = ("cramped_room", "coordination_ring", "counter_circuit_o_1order")
 
 
 def load_coord_layout():
-    """Import diagnostics/coordination/coord_layout.py with env_utils taken from the repository root."""
+    """Import diagnostics/coordination/coord_layout.py with overcooked.environment taken from the repository root."""
     if TOOL_DIR not in sys.path:
         sys.path.insert(0, TOOL_DIR)
     import coord_layout as C

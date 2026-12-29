@@ -26,7 +26,7 @@ Validation: game_stats onion/dish/soup_pickup = dispenser/pot pickups + counter 
   delivery counts equal game_stats; failed-into-teammate moves = coord_layout collisions_ego/_par; ineffective counts
   = coord_layout ineffective_ego/_par; all games exact.
 
-Ported from the analysis record coord_hierarchy_v2.py; only paths, I/O and naming changed (analysis/verification/VERIFICATION_coordination.md).
+Ported from the analysis record coord_hierarchy_v2.py; only paths, I/O and naming changed.
 Outputs: <derived>/coord_hierarchy.json (per-seed means of every count) and <derived>/coord_hierarchy_per_seed.csv
 (the same values, one row per layout, model and seed).
 

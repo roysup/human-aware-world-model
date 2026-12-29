@@ -7,7 +7,7 @@ deliveries. Run 1-5 = matched training seeds in a fixed order (same for both mod
 Sources: hierarchy_stats.json, coord_hierarchy.json, recovery_censor_check.json (in --derived-dir).
 
 Ported from the analysis record make_supp_tables_v4.py; only paths, I/O and naming changed, plus a Markdown rendering of
-the same LaTeX rows (analysis/verification/VERIFICATION_coordination.md).
+the same LaTeX rows.
 
     python analysis/tables/coordination_supp_tables.py [--derived-dir DIR] [--out-dir DIR]
 """

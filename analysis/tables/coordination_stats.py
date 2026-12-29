@@ -2,7 +2,7 @@
 correction; 'consistent' = same sign in all 5 seeds. Per measure and layout: per-seed values, means, paired difference
 HAWM - WM with a t 95% CI over the 5 seeds, and the number of seeds in each direction.
 
-Ported from the analysis record hierarchy_stats_v1.py; only paths, I/O and naming changed (analysis/verification/VERIFICATION_coordination.md).
+Ported from the analysis record hierarchy_stats_v1.py; only paths, I/O and naming changed.
 Input <derived>/coord_hierarchy.json; outputs <derived>/hierarchy_stats.json and <derived>/hierarchy_stats.csv.
 
     python analysis/tables/coordination_stats.py [--derived-dir DIR]

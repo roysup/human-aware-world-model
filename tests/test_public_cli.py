@@ -8,7 +8,7 @@ import pytest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-import cli_common as C  # noqa: E402
+from world_models import registry as C  # noqa: E402
 
 EXPECTED = {"WM": "wmdv3", "HAWM": "hawm", "HAWM-Coupled": "hawmmod", "HAWM-Decoupled": "hawmind",
             "HAWM-Separated": "hawmindsep", "HAWM-Coupled-Separated": "hawmmodsep"}
@@ -25,7 +25,7 @@ def test_public_to_internal_mapping():
 @pytest.mark.parametrize("model", list(EXPECTED))
 @pytest.mark.parametrize("layout", C.LAYOUTS)
 def test_configs_parse_with_the_trainer_and_name_the_model(model, layout):
-    from rssm.dv3.train import build_parser
+    from world_models.core.training import build_parser
     cfg = C.load_config(model, layout)
     assert cfg["model"] == model and cfg["internal_model"] == EXPECTED[model] and cfg["layout"] == layout
     ns = build_parser().parse_args(cfg["trainer_flags"] + ["--seed", "0", "--out-dir", "x"])
@@ -51,14 +51,17 @@ def test_dry_run_commands():
         assert cmd[cmd.index("--model") + 1] == internal and "--deterministic" in cmd
 
 
-def test_counter_circuit_partners_are_registered_with_the_reported_files():
-    # in a subprocess: registration changes module state, which other tests check in its unregistered form
-    code = ("import cli_common as C; C.register_counter_circuit_partners(eval_pins=True)\n"
-            "from rssm import final_eval as F, partners as P\n"
-            "assert P.SELECTED_BC_TRAIN_BY_LAYOUT[C.CC]['file'] == 'bc_train_seed6440.npz'\n"
-            "assert F.SELECTED_H_PROXY_BY_LAYOUT[C.CC]['file'] == 'h_proxy_seed5415.npz'\n"
-            "assert C.CC not in P.DEFERRED_LAYOUTS\n"
-            "from rssm.partners import model_dir; print(model_dir(C.CC))\n")
-    out = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True)
-    assert out.returncode == 0, out.stderr
-    assert out.stdout.strip().endswith("carroll_recipe_counter_circuit_o_1order")
+def test_counter_circuit_partners_are_pinned_with_the_reported_files():
+    from partners.loading import SELECTED_BC_TRAIN_BY_LAYOUT, model_dir, sha256_file
+    from world_models.core.final_evaluation import SELECTED_H_PROXY_BY_LAYOUT
+    cc = "counter_circuit_o_1order"
+    assert SELECTED_BC_TRAIN_BY_LAYOUT[cc]["file"] == "bc_train_seed6440.npz"
+    assert SELECTED_H_PROXY_BY_LAYOUT[cc]["file"] == "h_proxy_seed5415.npz"
+    assert sha256_file(os.path.join(model_dir(cc), "bc_train_seed6440.npz")).startswith("c83c9e0b")
+    assert sha256_file(os.path.join(model_dir(cc), "h_proxy_seed5415.npz")).startswith("7ab17853")
+    assert model_dir(cc).replace(os.sep, "/").endswith("partners/models/counter_circuit_o_1order")
+
+
+def test_internal_identifiers_resolve_to_public_names():
+    for public, (_, internal) in C.MODELS.items():
+        assert C.resolve_model(internal) == public

@@ -5,9 +5,9 @@ read-only: no model or partner file is opened and no planner is built (compute_p
 change the dynamics).
 
 Reconstruction. A game record (replay format cp1_replay_v2: joint-action string, start state, delivery timeline) is
-re-simulated with env_utils.VectorizedOvercooked(layout, old_dynamics=True) (2019 dynamics) from the layout's reset
-state. env_utils.py is imported from the repository root (see install()). The 401 OvercookedState objects (start, after
-each of the 400 joint actions; the last one is env_utils' last_terminal_states) are decoded directly (players'
+re-simulated with overcooked.environment.VectorizedOvercooked(layout, old_dynamics=True) (2019 dynamics) from the layout's reset
+state. overcooked/environment.py is imported from the repository root (see install()). The 401 OvercookedState objects (start, after
+each of the 400 joint actions; the last one is overcooked.environment' last_terminal_states) are decoded directly (players'
 positions, orientations and held objects; every pot's soup; counter objects), so nothing is layout-shaped. 'exact' =
 the record's start state equals the reset state AND the re-simulated team sparse return equals the record AND (if
 recorded) the delivery timeline [step, seat, reward] is identical.
@@ -117,7 +117,7 @@ _TREE = {"path": None}
 
 
 def install(tree: str) -> None:
-    """Put the directory that contains env_utils.py (the repository root) on sys.path."""
+    """Put the directory that contains overcooked/environment.py (the repository root) on sys.path."""
     tree = os.path.abspath(tree)
     if tree not in sys.path:
         sys.path.insert(0, tree)
@@ -131,7 +131,7 @@ def quiet():
 
 
 def make_env(layout: str):
-    from env_utils import VectorizedOvercooked
+    from overcooked.environment import VectorizedOvercooked
     with quiet():
         env = VectorizedOvercooked(layout, num_envs=1, horizon=H, old_dynamics=True, obs_encoding="modern26",
                                    compute_potential=False)
@@ -224,7 +224,7 @@ def _as_struct(x):
 def reconstruct(row: Dict, layout: str, env=None) -> Dict:
     """Re-simulate one game. Returns the 401 states, both players' actions, per-step team sparse reward, the per-seat
     delivery timeline, the game_stats events and 'exact' / 'start_ok'."""
-    from overcooked_ai_py.mdp.actions import Action  # noqa: F401  (env_utils imports it too)
+    from overcooked_ai_py.mdp.actions import Action  # noqa: F401  (overcooked.environment imports it too)
     seat = int(row["ego_seat"])
     env = env or make_env(layout)
     env.reset()

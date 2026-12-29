@@ -1,6 +1,6 @@
 {
  "tool": "analysis/tables/coordination_hierarchy.py",
- "coord_layout_sha256": "38b3a553641cd7dfe600c8c0827368948faa8b9ad09fe6d1afb3c55cfd7fc7eb",
+ "coord_layout_sha256": "bd6e8cb93cafc1b2deb99d42a57b99e8e74dfc4edf8b3c149d33d8c52bf835ca",
  "files": {
   "cramped_room|HAWM|9456": [
    "results/coordination/replays/HAWM_cramped_room_s9456_500k_replays.json.gz",

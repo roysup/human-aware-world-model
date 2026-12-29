@@ -10,7 +10,7 @@ Replays all 2,400 recorded 500k H_proxy games (as coordination_hierarchy.py) and
  V5 INTERACT never changes position or orientation; effective (held changed) vs ineffective.
  V6 no-change steps = STAY + terrain no-turn + teammate no-turn + same-cell no-turn + ineffective INTERACT, exactly.
 
-Ported from the analysis record verify_accounting_v1.py; only paths, I/O and naming changed (analysis/verification/VERIFICATION_coordination.md).
+Ported from the analysis record verify_accounting_v1.py; only paths, I/O and naming changed.
 Output: <derived>/verify_accounting.json.
 
     python analysis/tables/coordination_verify_accounting.py [--replays DIR] [--out-dir DIR] [--workers N]

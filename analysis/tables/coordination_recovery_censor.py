@@ -5,7 +5,7 @@ coord_layout.metrics: after each run of joint collision steps ending at e, recov
 runs only, (b) the share of runs that are censored, (c) the mean censored value. Per seed = mean over 80 games (games
 with no qualifying run -> NaN, skipped), as in coordination_hierarchy.py.
 
-Ported from the analysis record recovery_censor_check_v1.py; only paths, I/O and naming changed (analysis/verification/VERIFICATION_coordination.md).
+Ported from the analysis record recovery_censor_check_v1.py; only paths, I/O and naming changed.
 Output: <derived>/recovery_censor_check.json.
 
     python analysis/tables/coordination_recovery_censor.py [--replays DIR] [--out-dir DIR] [--workers N]

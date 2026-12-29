@@ -4,11 +4,11 @@
     python evaluate.py --ppo-ckpt runs/ppobc_cr_s9456/<checkpoint>.pt --layout cramped_room --out-json eval_ppo.json
     python evaluate.py --baseline bc_train --layout cramped_room --out-json eval_bc_hproxy.json
 
-Runs the unchanged evaluator `rssm.final_eval` under strict deterministic algorithms with the reported protocol:
+Runs the evaluator `world_models.core.final_evaluation` under strict deterministic algorithms with the reported protocol:
 40 episodes per partner and seat, 10 parallel environments, evaluation seed 2026, horizon 400, ego actions sampled
 from the actor. The per-episode returns and the joint actions of every game are written to --out-json (and a
-*_replays.json next to it). For Counter Circuit the partner models are registered in memory first (cli_common.py).
-Extra arguments after `--` are passed to rssm.final_eval unchanged.
+*_replays.json next to it).
+Extra arguments after `--` are passed to world_models.core.final_evaluation unchanged.
 """
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ import json
 import os
 import sys
 
-import cli_common as C
+from world_models import registry as C
 
 PROTOCOL = ["--num-episodes", "40", "--num-envs", "10", "--seed", "2026", "--horizon", "400",
             "--allow-nonfinal-checkpoint"]
@@ -52,18 +52,15 @@ def main(argv=None) -> None:
     who_args = [os.path.abspath(x) if x.endswith(".pt") else x for x in who_args]
     fargs = who_args + ["--layout", a.layout] + PROTOCOL + ["--out-json", os.path.abspath(a.out_json)] \
         + (["--cpu"] if a.cpu else []) + extra
-    print(json.dumps({"command": ["python", "-m", "rssm.final_eval"] + fargs}), flush=True)
+    print(json.dumps({"command": ["python", "-m", "world_models.core.final_evaluation"] + fargs}), flush=True)
     if a.dry_run:
         return
     C.reexec_with_deterministic_env()
     C.prepare_imports()
-    if a.layout == C.CC:
-        print("[evaluate] Counter Circuit partners registered: "
-              + json.dumps(C.register_counter_circuit_partners(eval_pins=True)), flush=True)
-    from rssm.dv3.determinism import apply_determinism
+    from world_models.core.determinism import apply_determinism
     print(f"[evaluate] strict determinism: {apply_determinism(True)}", flush=True)
-    from rssm import final_eval as F
-    sys.argv = ["rssm.final_eval"] + fargs
+    from world_models.core import final_evaluation as F
+    sys.argv = ["world_models.core.final_evaluation"] + fargs
     F.main(fargs)
 
 

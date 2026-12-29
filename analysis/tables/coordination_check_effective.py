@@ -4,7 +4,7 @@
 timer), plus whether the team's sparse reward or the delivery list changed at that step by the agent. Tabulates by
 faced-tile kind.
 
-Ported from the analysis record check_effective_def_v2.py; only paths, I/O and naming changed (analysis/verification/VERIFICATION_coordination.md).
+Ported from the analysis record check_effective_def_v2.py; only paths, I/O and naming changed.
 Output: <derived>/check_effective_def.json.
 
     python analysis/tables/coordination_check_effective.py [--replays DIR] [--out-dir DIR] [--workers N]

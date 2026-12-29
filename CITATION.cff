@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or the released results, please cite the paper below."
 title: "Human-Aware World Models (HAWM)"
-version: 1.0.0
+version: 1.1.0
 license: MIT
 repository-code: "https://github.com/roysup/human-aware-world-model"
 authors:

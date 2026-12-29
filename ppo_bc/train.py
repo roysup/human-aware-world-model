@@ -8,10 +8,10 @@ iterations   NUM_UPDATES = PPO_RUN_TOT_TIMESTEPS // 12000 (ppo2.py:135); each it
              30 envs x 400 steps = exactly one episode per env (ppo.py:82-89). cramped_room: 666
              iterations = 7,992,000 environment transitions (one transition = one joint step).
 seats        the learner's seat is drawn per episode, the SAME for all 30 envs, from Carroll's
-             fixed sequence (carroll.seats; overcooked_env.py:249, 302)
+             fixed sequence (overcooked.seats; overcooked_env.py:249, 302)
 observation  --obs-encoding: "modern26" (default; the modern overcooked_ai 26-channel lossless encoding
              of the learner's seat, as used by the world-model agents) or "carroll2019" (Carroll's 20 channels,
-             bit-identical to his encoder, including its object-shadowing defect; carroll.encoding).
+             bit-identical to his encoder, including its object-shadowing defect; overcooked.encoding).
              Carroll's PPO used the 2019 encoder; the default departs from it to avoid the defect.
 partner      per environment: self-play with probability p (drawn per env per episode,
              runner.py:34), else the frozen BC_train. Self-play partner = the current policy on
@@ -19,9 +19,9 @@ partner      per environment: self-play with probability p (drawn per env per ep
              (runner.py:62-70, 111). BC_train: Carroll's stochastic agent with the 2019 unstuck
              rule, ONE INDEPENDENT AGENT PER (ENV, SEAT) RESET EVERY EPISODE -- an intentional
              correction of Carroll's training code, which shared one unstuck history across
-             all envs (see rssm.partners).
+             all envs (see partners.loading).
 reward       sparse team reward + f * (both players' shaped rewards) (RewardShapingEnv,
-             baselines_utils.py:22-61); f annealed by carroll.schedules.shaping_factor
+             baselines_utils.py:22-61); f annealed by overcooked.schedules.shaping_factor
 schedules    f and p are re-computed after every update from x = update * 12000 and used by
              the next iteration (ppo2.py:255-323); LR anneals linearly from LR to LR/LR_ANNEALING
              (ppo2.py:84-88); clip range constant
@@ -31,12 +31,12 @@ PPO          GAE(gamma, lambda) with the episode end treated as terminal (runner
              old value; loss = pg - ENTROPY * H + VF_COEF * vf; global-norm clip MAX_GRAD_NORM;
              tf Adam eps 1e-5 (ppo2/model.py). --coef-source selects ENTROPY / VF_COEF / MAX_GRAD_NORM:
              "as_run" (default, used for the reported runs: what Carroll's TF graph executed, entropy 0,
-             VF 0.5, clip 0.5 on every layout; carroll.layouts.AS_RUN_COEFS) or "configured" (Carroll's
+             VF 0.5, clip 0.5 on every layout; overcooked.layouts.AS_RUN_COEFS) or "configured" (Carroll's
              configuration and the paper's Table 3, e.g. VF 0.1 on Forced Coordination and Counter Circuit).
 effective    the settings actually passed to the loss, the gradient clip, the optimizer, GAE and the
              minibatch loop are captured in every iteration and must not change during the run (or across
              a resume); they are written to effective.json, every checkpoint and resume.pt
-             (carroll.layouts.effective_expected gives the values a configuration implies).
+             (overcooked.layouts.effective_expected gives the values a configuration implies).
              Per iteration the log records the pre-clip global gradient norm (mean, max), the fraction
              of minibatch updates that were clipped, and the run stops if a loss or norm is not finite.
 best model   Carroll's "best" rule (ppo2.py:277-289): saved when the training mean sparse return
@@ -71,15 +71,15 @@ _REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if _REPO not in sys.path:
     sys.path.insert(0, _REPO)
 
-from carroll.layouts import ppo_bc_config, get_layout                     # noqa: E402
-from carroll.seats import CarrollSeatSequence                             # noqa: E402
-from carroll import schedules                                             # noqa: E402
+from overcooked.layouts import ppo_bc_config, get_layout                     # noqa: E402
+from overcooked.seats import CarrollSeatSequence                             # noqa: E402
+from overcooked import schedules  # noqa: E402
 from ppo_bc.model import CarrollPPONet, TFAdam, neglogp_entropy, clip_by_global_norm_, LEAKY_SLOPE   # noqa: E402
 
 PPO_BC_VERSION = "2026-10-20.3"
 DEFAULT_OBS_ENCODING = "modern26"         # avoids the 2019 encoder's object-shadowing defect
-SEAT_PROTOCOL = "carroll_sync"            # carroll.seats: synchronized, fixed sequence
-PARTNER_MEMORY = "per_env"                # intentional correction (rssm.partners)
+SEAT_PROTOCOL = "carroll_sync"            # overcooked.seats: synchronized, fixed sequence
+PARTNER_MEMORY = "per_env"                # intentional correction (partners.loading)
 MILESTONES = (500_000, 1_000_000, 3_000_000)
 
 TRAIN_COLUMNS = [
@@ -200,7 +200,7 @@ def component_grad_norms(net, pg_loss, entropy, vf_loss, ent_coef, vf_coef):
 def effective_block(net, opt, used: Dict, cfg: Dict) -> Dict:
     """The settings one iteration ACTUALLY used, read from the call arguments recorded in the update loop
     (`used`) and from the instantiated network and optimizer. Compared with
-    carroll.layouts.effective_expected(cfg) by tests."""
+    overcooked.layouts.effective_expected(cfg) by tests."""
     calls = used["loss_calls"]
     if len(calls) != 1:
         raise RuntimeError(f"loss / clip arguments changed within an iteration: {sorted(calls)}")
@@ -225,7 +225,7 @@ def effective_block(net, opt, used: Dict, cfg: Dict) -> Dict:
 
 
 class PPOActorAdapter:
-    """rssm.eval.evaluate interface for a CarrollPPONet (sampled actions, as Carroll evaluates)."""
+    """world_models.core.evaluation.evaluate interface for a CarrollPPONet (sampled actions, as Carroll evaluates)."""
 
     def __init__(self, net, device):
         self.net, self.device = net, device
@@ -248,7 +248,7 @@ def load_policy(path: str, device=torch.device("cpu")):
         raise ValueError(f"{path} is not a PPO_BC checkpoint")
     c, w, h = ck["obs_shape"]
     cfg = ck["config"]
-    from env_utils import OBS_CHANNELS
+    from overcooked.environment import OBS_CHANNELS
     enc = ck.get("obs_encoding")
     if enc not in OBS_CHANNELS or OBS_CHANNELS[enc] != c or cfg.get("obs_encoding") != enc:
         raise ValueError(f"{path}: inconsistent observation record (obs_encoding={enc!r}, "
@@ -303,7 +303,7 @@ def parse_args(argv=None):
     p.add_argument("--coef-source", choices=["configured", "as_run"], default="as_run",
                    help="ENTROPY / VF_COEF / MAX_GRAD_NORM: 'as_run' (default; decision 6 of 20 Oct 2026) = the "
                         "values Carroll's TF graph actually used (0.0 / 0.5 / 0.5 on every layout; "
-                        "carroll.layouts.AS_RUN_COEFS); 'configured' = his configuration and the paper's Table 3 "
+                        "overcooked.layouts.AS_RUN_COEFS); 'configured' = his configuration and the paper's Table 3 "
                         "(e.g. 0.1 / 0.5 / 0.1 on cramped_room)")
     # Overrides of Carroll's settings: for smoke tests only (recorded in config.json "overrides").
     p.add_argument("--num-envs", type=int, default=None)
@@ -317,10 +317,10 @@ def parse_args(argv=None):
 
 def main(argv=None):
     args = parse_args(argv)
-    from env_utils import VectorizedOvercooked
-    from rssm.partners import (check_partner_allowed, check_selected_bc_train, make_partner,
+    from overcooked.environment import VectorizedOvercooked
+    from partners.loading import (check_partner_allowed, check_selected_bc_train, make_partner,
                                selected_bc_train_path)
-    from rssm.eval import evaluate
+    from world_models.core.evaluation import evaluate
 
     lay = get_layout(args.layout)
     args.layout = lay.modern
@@ -357,7 +357,7 @@ def main(argv=None):
     partner = make_partner("carroll_bc", partner_path, layout=lay.modern, num_envs=N, seed=args.seed,
                            device=torch.device("cpu"), purpose="train")
     partner.check_env(env)
-    C, W, H = env.channels, env.height, env.width          # env_utils: obs (N, 2, C, W, H)
+    C, W, H = env.channels, env.height, env.width          # overcooked.environment: obs (N, 2, C, W, H)
     torch.manual_seed(args.seed)
     net = CarrollPPONet(C, W, H, env.num_actions, cfg["NUM_FILTERS"], cfg["NUM_CONV_LAYERS"],
                         cfg["SIZE_HIDDEN_LAYERS"], cfg["NUM_HIDDEN_LAYERS"]).to(device)

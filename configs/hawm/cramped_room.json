@@ -11,14 +11,14 @@
   5987,
   516
  ],
- "trainer": "python -m rssm.dv3.train",
+ "trainer": "python -m world_models.core.training",
  "trainer_flags": [
   "--layout",
   "cramped_room",
   "--partner-type",
   "carroll_bc",
   "--partner-model",
-  "bc_models/carroll_recipe_cramped_room/bc_train_seed5415.npz",
+  "partners/models/cramped_room/bc_train_seed5415.npz",
   "--train-ego-seat",
   "carroll",
   "--obs-encoding",
@@ -69,7 +69,7 @@
   "--partner-type",
   "carroll_bc",
   "--partner-model",
-  "bc_models/carroll_recipe_cramped_room/bc_train_seed5415.npz",
+  "partners/models/cramped_room/bc_train_seed5415.npz",
   "--train-ego-seat",
   "carroll",
   "--obs-encoding",
@@ -144,7 +144,7 @@
  ],
  "deterministic": true,
  "evaluation": {
-  "tool": "python -m rssm.final_eval",
+  "tool": "python -m world_models.core.final_evaluation",
   "partners": [
    "BC_train",
    "H_proxy"
